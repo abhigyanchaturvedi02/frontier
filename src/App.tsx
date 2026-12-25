@@ -152,7 +152,7 @@ export function App() {
         </section>
         <p className="note caveat">Returns here describe the past {dates.length - 1} {PERIOD[perYear]}s. Losses of this size have already happened {listed(series.filter((x) => x <= -tail.var).length)} in that time. Past returns do not predict future ones.</p>
       </main>
-      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. Not investment advice. <a href="https://github.com/abhigyanchaturvedi02/frontier">Source</a></footer>
+      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. Not investment advice. <a href="https://github.com/abhigyanchaturvedi02/frontier">Source</a> · <a href="privacy/">Privacy</a></footer>
     </>
   );
 }
